@@ -1,0 +1,10 @@
+.bgimg {
+  background-position: center;
+  background-size: cover;
+  background-image: url("./assets/coffeehouse.jpg");
+  min-height: 75vh;
+}
+
+.menu {
+  display: none;
+}
